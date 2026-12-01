@@ -3,21 +3,6 @@ import type { SelectedWorkItem } from "./homeContent";
 // Design Engineering's "Client work" section.
 export const clientWork: SelectedWorkItem[] = [
   {
-    title: "Fitness AI: from idea to App Store",
-    statusLabel: "Shipped",
-    statusBg: "#e0f5e5",
-    statusText: "#176e33",
-    context: "Product Designer · Mobile App Builders · 2025–26",
-    description:
-      "Logging a meal from one photo takes 9 seconds, down from the 2 minutes a typical tracker needs. 6 of 8 testers found what was left for the day at a glance, now live on the App Store and Play Store.",
-    image: "/redesign/projects/fitnessai.png",
-    imageFit: "cover",
-    tags: ["0→1 product", "Data visualisation", "iOS & Android"],
-    href: "https://www.behance.net/gallery/256568619/Fitness-AI-Calories-Tracker",
-    cardBg: "#f7f7f7",
-    buttonLabel: "View project",
-  },
-  {
     title: "Hatchyverse: onboarding that cut drop-off 14%",
     statusLabel: "Live",
     statusBg: "#e5edff",

@@ -20,8 +20,8 @@ function shouldTrack(): boolean {
 }
 
 const CASE_STUDY_PAGES: Record<string, string> = {
-  "/fitness-ai": "Fitness AI",
   "/hollis": "Hollis",
+  "/stikko": "Stikko",
   "/pill-pal": "Pill Pal",
   "/swiftcart": "Swiftcart",
 };

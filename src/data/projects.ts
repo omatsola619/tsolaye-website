@@ -58,18 +58,6 @@ const engineeringProjects: Project[] = [
     href: "https://hatchyverse.com",
   },
   {
-    title: "Fitness AI Mobile App",
-    description:
-      "A data-driven fitness platform that helps users track calories, habits and progress with clarity instead of complexity. I designed the mobile app to turn data into actionable insights.",
-    image: "/redesign/projects/fitnessai.png",
-    imageFit: "cover",
-    tags: ["Design system", "UX/UI", "Components"],
-    buttonLabel: "View In App Store",
-    buttonColor: "#1a70dd",
-    cardBg: "#f7f7f7",
-    href: "https://hatchyverse.com",
-  },
-  {
     title: "Hatchyverse Gaming App",
     description:
       "A Web3-powered gaming ecosystem built to merge play, ownership, and community. I worked on designing scalable interfaces that balance visual storytelling with usability ensuring complex blockchain concepts feel accessible to everyday players.",
@@ -96,7 +84,7 @@ const byTitle = (title: string): Project => {
 export const engineeringSections: ProjectSection[] = [
   {
     title: "Client Work",
-    projects: [byTitle("Fitness AI Mobile App"), byTitle("Hatchyverse Gaming App")],
+    projects: [byTitle("Hatchyverse Gaming App")],
   },
   {
     title: "Products I Built",

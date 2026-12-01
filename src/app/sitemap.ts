@@ -1,7 +1,7 @@
 import type { MetadataRoute } from "next";
 
 const BASE = "https://eyeoyibotsolaye.com";
-const paths = ["/", "/about", "/design-engineering", "/fitness-ai", "/pill-pal", "/swiftcart", "/hollis"];
+const paths = ["/", "/about", "/design-engineering", "/hollis", "/stikko", "/pill-pal", "/swiftcart"];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return paths.map((path) => ({

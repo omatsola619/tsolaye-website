@@ -21,20 +21,6 @@ export type SelectedWorkItem = {
 // from that project's case study, not a generic summary.
 export const selectedWork: SelectedWorkItem[] = [
   {
-    title: "Fitness AI: from idea to App Store",
-    statusLabel: "Shipped",
-    statusBg: "#e0f5e5",
-    statusText: "#176e33",
-    context: "Product Designer · Mobile App Builders · 2025–26",
-    description:
-      "Logging a meal from one photo takes 9 seconds, down from the 2 minutes a typical tracker needs. In testing, 6 of 8 people found what was left for the day at a glance, and the AI estimates earned a 4.1/5 trust score.",
-    image: "/redesign/projects/fitnessai.png",
-    imageFit: "cover",
-    tags: ["0→1 product", "Data visualisation", "iOS"],
-    href: "/fitness-ai",
-    cardBg: "#f7f7f7",
-  },
-  {
     title: "Hollis: the plan before the paperwork",
     statusLabel: "Case study",
     statusBg: "#edede8",
@@ -47,6 +33,20 @@ export const selectedWork: SelectedWorkItem[] = [
     tags: ["Onboarding", "Fintech", "iOS and web"],
     href: "/hollis",
     cardBg: "#f1f1f1",
+  },
+  {
+    title: "Stikko: saving a child can feel",
+    statusLabel: "Case study",
+    statusBg: "#edede8",
+    statusText: "#4d4a45",
+    context: "Product Designer · Kids fintech · iOS · 2026",
+    description:
+      "Every $10 saved becomes a sticker. In testing, 6 of 7 kids understood “1 sticker = $10” with no help and 5 of 7 read “Mum says yes first,” with both tasks scoring 5.2 of 7 for ease.",
+    image: "/redesign/projects/stikko.jpg",
+    imageFit: "cover",
+    tags: ["Kids fintech", "Research", "iOS"],
+    href: "/stikko",
+    cardBg: "#f7f7f7",
   },
   {
     title: "Pill Pal: never miss a dose",
@@ -119,8 +119,8 @@ export type PlaygroundShot = {
 };
 
 // Home's "Playground" — quick concepts in motion, not full case studies.
-// Films are the original 1440x1800 exports, unchanged. Only Axial Open has a
-// sound track (music); the other three were exported silent.
+// Films are the original 1440x1800 exports, unchanged. Axial Open and Velune
+// have a sound track (music); the other two were exported silent.
 export const playgroundShots: PlaygroundShot[] = [
   {
     caption: "Axial Open · watch website concept",
@@ -130,9 +130,10 @@ export const playgroundShots: PlaygroundShot[] = [
     aspect: "1440/1800",
   },
   {
-    caption: "Moko · kids' money app concept",
-    image: "/redesign/exploration/moko-poster.jpg",
-    video: "/redesign/exploration/moko.mp4",
+    caption: "Velune · perfume brand concept",
+    image: "/redesign/exploration/velune-poster.jpg",
+    video: "/redesign/exploration/velune.mp4",
+    hasSound: true,
     aspect: "1440/1800",
   },
   {

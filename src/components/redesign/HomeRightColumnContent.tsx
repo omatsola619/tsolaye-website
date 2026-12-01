@@ -19,7 +19,7 @@ export default function HomeRightColumnContent() {
           className="font-[family-name:var(--font-dm-sans)] font-semibold text-[22px] lg:text-[28px]"
           style={{ color: "var(--rd-text)" }}
         >
-          Shipped products first, then case studies.
+          Deep case studies, tested with real people.
         </p>
       </div>
 
