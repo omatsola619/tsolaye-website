@@ -37,7 +37,7 @@ export default function SelectedWorkCard({ item }: { item: SelectedWorkItem }) {
           />
         </a>
 
-        <div className="flex gap-[8px] items-center mt-4">
+        <div className="flex flex-col items-start gap-[8px] mt-4">
           <span
             className="flex items-center justify-center px-[10px] py-[4px] rounded-full shrink-0"
             style={{ backgroundColor: statusBg }}

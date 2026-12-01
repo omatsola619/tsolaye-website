@@ -47,10 +47,10 @@ export default function HomeLeftColumn() {
           {/* Proof row — real results on the first screen (echoed from About). */}
           <div className="grid grid-cols-3 gap-x-[14px] w-full lg:w-[462px] mt-[4px] font-[family-name:var(--font-dm-sans)]">
             {[
-              ["25+", "projects delivered"],
-              ["28%", "less onboarding drop-off"],
-              ["5", "live products"],
-            ].map(([num, label]) => (
+              { num: "25+", label: "projects delivered" },
+              { num: "28%", label: "less drop-off" },
+              { num: "5", label: "live products" },
+            ].map(({ num, label }) => (
               <div key={label} className="flex flex-col">
                 <span className="font-semibold text-[24px] lg:text-[30px] leading-none" style={{ color: "var(--rd-text)" }}>
                   {num}

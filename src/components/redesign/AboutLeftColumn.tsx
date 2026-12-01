@@ -4,9 +4,9 @@ import PrimaryButton from "./PrimaryButton";
 import WhatClientsSay from "./about/WhatClientsSay";
 import { EMAIL, LINKEDIN_URL } from "@/data/contact";
 
-const stats = [
+const stats: { num: string; label: string; labelMobile?: string }[] = [
   { num: "25+", label: "Projects delivered" },
-  { num: "28%", label: "Less onboarding drop-off" },
+  { num: "28%", label: "Less onboarding drop-off", labelMobile: "Less drop-off" },
   { num: "5", label: "Live products" },
 ];
 
@@ -117,7 +117,14 @@ export default function AboutLeftColumn() {
                   className="font-[family-name:var(--font-sans)] font-medium text-[11px] lg:text-[12px] tracking-[0.06px] lg:whitespace-nowrap"
                   style={{ color: "var(--rd-text-muted)" }}
                 >
-                  {stat.label}
+                  {stat.labelMobile ? (
+                    <>
+                      <span className="lg:hidden">{stat.labelMobile}</span>
+                      <span className="hidden lg:inline">{stat.label}</span>
+                    </>
+                  ) : (
+                    stat.label
+                  )}
                 </p>
               </div>
             </div>

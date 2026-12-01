@@ -30,7 +30,7 @@ export const selectedWork: SelectedWorkItem[] = [
     context: "Product Designer · Fintech · iOS and web · 2026",
     result: "6 of 8 reached their plan with no help",
     description:
-      "In testing, 6 of 8 people reached their monthly plan without help, and only 2 of 8 stopped at the SSN step, down from 4 of 6 in the investing apps they already used.",
+      "Just 2 of 8 stalled at the SSN step, down from 4 of 6 in the investing apps they already used. The plan comes before the paperwork.",
     image: "/redesign/projects/hollis.jpg",
     imageFit: "cover",
     tags: ["Onboarding", "Fintech", "iOS and web"],
@@ -45,7 +45,7 @@ export const selectedWork: SelectedWorkItem[] = [
     context: "Product Designer · Kids fintech · iOS · 2026",
     result: "6 of 7 kids understood “1 sticker = $10”",
     description:
-      "Every $10 saved becomes a sticker. In testing, 6 of 7 kids understood “1 sticker = $10” with no help and 5 of 7 read “Mum says yes first,” with both tasks scoring 5.2 of 7 for ease.",
+      "Every $10 saved becomes a sticker. 5 of 7 kids read “Mum says yes first” on their own, and both core tasks scored 5.2 of 7 for ease.",
     image: "/redesign/projects/stikko.jpg",
     imageFit: "cover",
     tags: ["Kids fintech", "Research", "iOS"],
