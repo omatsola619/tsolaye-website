@@ -5,7 +5,7 @@ import type { SelectedWorkItem } from "@/data/homeContent";
 import TagLabel from "./TagLabel";
 
 export default function SelectedWorkCard({ item }: { item: SelectedWorkItem }) {
-  const { title, statusLabel, statusBg, statusText, context, description, image, imageFit, tags, href, cardBg } =
+  const { title, statusLabel, statusBg, statusText, context, result, description, image, imageFit, tags, href, cardBg } =
     item;
   const buttonLabel = item.buttonLabel ?? "Read case study";
   const external = /^https?:\/\//.test(href);
@@ -22,7 +22,7 @@ export default function SelectedWorkCard({ item }: { item: SelectedWorkItem }) {
           href={href}
           target={external ? "_blank" : undefined}
           rel={external ? "noreferrer" : undefined}
-          className={`relative w-full rounded-[12px] overflow-hidden shrink-0 aspect-[326/190] block ${
+          className={`relative w-full rounded-[12px] overflow-hidden shrink-0 aspect-[3232/2528] block ${
             imageFit === "contain" ? "rd-contain-bg bg-white" : ""
           }`}
         >
@@ -66,6 +66,16 @@ export default function SelectedWorkCard({ item }: { item: SelectedWorkItem }) {
         >
           {title}
         </a>
+
+        {result && (
+          <span
+            className="inline-flex items-center gap-[6px] mt-2 px-[10px] py-[5px] rounded-full font-[family-name:var(--font-dm-sans)] font-medium text-[12px] leading-none"
+            style={{ backgroundColor: "var(--rd-cta-chip-bg)", color: "var(--rd-cta-text)" }}
+          >
+            <span className="size-[6px] rounded-full shrink-0" style={{ backgroundColor: "var(--rd-cta-text)" }} />
+            {result}
+          </span>
+        )}
 
         <p
           className="w-full font-[family-name:var(--font-dm-sans)] text-[14px] leading-[1.55] mt-2 opacity-70"
@@ -115,7 +125,7 @@ export default function SelectedWorkCard({ item }: { item: SelectedWorkItem }) {
           href={href}
           target={external ? "_blank" : undefined}
           rel={external ? "noreferrer" : undefined}
-          className={`relative w-full rounded-[12px] overflow-hidden shrink-0 aspect-[687/443] block ${
+          className={`relative w-full rounded-[12px] overflow-hidden shrink-0 aspect-[3232/2528] block ${
             imageFit === "contain" ? "rd-contain-bg bg-white" : ""
           }`}
         >
@@ -162,6 +172,15 @@ export default function SelectedWorkCard({ item }: { item: SelectedWorkItem }) {
           >
             {title}
           </a>
+          {result && (
+            <span
+              className="inline-flex items-center gap-[7px] px-[12px] py-[6px] rounded-full font-[family-name:var(--font-dm-sans)] font-medium text-[14px] leading-none"
+              style={{ backgroundColor: "var(--rd-cta-chip-bg)", color: "var(--rd-cta-text)" }}
+            >
+              <span className="size-[7px] rounded-full shrink-0" style={{ backgroundColor: "var(--rd-cta-text)" }} />
+              {result}
+            </span>
+          )}
           <p
             className="w-full font-[family-name:var(--font-dm-sans)] text-[18px] leading-normal opacity-60 tracking-[-0.27px]"
             style={{ color: "var(--rd-text)" }}

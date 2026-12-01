@@ -28,13 +28,39 @@ export default function HomeLeftColumn() {
               I design products and ship them.
             </h1>
           </div>
+          {/* Role line — states the title recruiters and ATS filters search for. */}
+          <p
+            className="font-[family-name:var(--font-dm-sans)] font-semibold text-[14px] lg:text-[15px] tracking-[-0.2px]"
+            style={{ color: "var(--rd-text-muted)" }}
+          >
+            Product Designer &amp; Design Engineer
+          </p>
           <p
             className="font-[family-name:var(--font-dm-sans)] text-[15px] lg:text-[16px] leading-[1.55] lg:leading-[22px] tracking-[-1px] opacity-80 w-full lg:w-[462px]"
             style={{ color: "var(--rd-text)" }}
           >
-            I help founders and product teams make better product decisions before costly
-            mistakes happen. Then I turn those decisions into live apps and websites.
+            I help founders and product teams design and ship clear mobile and web products
+            across fintech, health, and consumer apps. I test every one with real users
+            before it launches.
           </p>
+
+          {/* Proof row — real results on the first screen (echoed from About). */}
+          <div className="grid grid-cols-3 gap-x-[14px] w-full lg:w-[462px] mt-[4px] font-[family-name:var(--font-dm-sans)]">
+            {[
+              ["25+", "projects delivered"],
+              ["28%", "less onboarding drop-off"],
+              ["5", "live products"],
+            ].map(([num, label]) => (
+              <div key={label} className="flex flex-col">
+                <span className="font-semibold text-[24px] lg:text-[30px] leading-none" style={{ color: "var(--rd-text)" }}>
+                  {num}
+                </span>
+                <span className="text-[12px] lg:text-[13px] leading-[1.3] mt-[6px] opacity-60" style={{ color: "var(--rd-text)" }}>
+                  {label}
+                </span>
+              </div>
+            ))}
+          </div>
         </div>
 
         {/* ---------- Mobile ---------- */}

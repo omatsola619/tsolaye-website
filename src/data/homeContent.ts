@@ -4,6 +4,8 @@ export type SelectedWorkItem = {
   statusBg: string;
   statusText: string;
   context: string;
+  /** Short result shown as a chip under the title (outcome-first, leads the eye). */
+  result?: string;
   description: string;
   image: string;
   imageFit: "cover" | "contain";
@@ -26,6 +28,7 @@ export const selectedWork: SelectedWorkItem[] = [
     statusBg: "#edede8",
     statusText: "#4d4a45",
     context: "Product Designer · Fintech · iOS and web · 2026",
+    result: "6 of 8 reached their plan with no help",
     description:
       "In testing, 6 of 8 people reached their monthly plan without help, and only 2 of 8 stopped at the SSN step, down from 4 of 6 in the investing apps they already used.",
     image: "/redesign/projects/hollis.jpg",
@@ -40,6 +43,7 @@ export const selectedWork: SelectedWorkItem[] = [
     statusBg: "#edede8",
     statusText: "#4d4a45",
     context: "Product Designer · Kids fintech · iOS · 2026",
+    result: "6 of 7 kids understood “1 sticker = $10”",
     description:
       "Every $10 saved becomes a sticker. In testing, 6 of 7 kids understood “1 sticker = $10” with no help and 5 of 7 read “Mum says yes first,” with both tasks scoring 5.2 of 7 for ease.",
     image: "/redesign/projects/stikko.jpg",
@@ -54,6 +58,7 @@ export const selectedWork: SelectedWorkItem[] = [
     statusBg: "#edede8",
     statusText: "#4d4a45",
     context: "Product Designer · Healthcare · iOS",
+    result: "5 of 5 confirmed a dose unaided",
     description:
       "In usability testing, 5 of 5 people confirmed a dose without help and 4 of 5 added a new medicine unaided, built around large type and confirm-to-dismiss reminders.",
     image: "/redesign/projects/pillpal.jpg",
@@ -68,6 +73,7 @@ export const selectedWork: SelectedWorkItem[] = [
     statusBg: "#edede8",
     statusText: "#4d4a45",
     context: "Product Designer · Cultural travel · Website",
+    result: "Immersive cultural travel, concept to UI",
     description:
       "CultureScape offers immersive journeys into global traditions, rituals, food, fashion, and stories, giving you a unique way to experience cultures without booking a flight.",
     image: "/redesign/projects/culturescape.jpg",

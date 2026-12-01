@@ -37,24 +37,69 @@ const manrope = Manrope({
 export const metadata: Metadata = {
   metadataBase: new URL("https://eyeoyibotsolaye.com"),
   title: {
-    default: "Tsolaye - Product Designer",
-    template: "%s | Tsolaye",
+    default: "Tsolaye Eyeoyibo, Product Designer and Design Engineer",
+    template: "%s | Tsolaye Eyeoyibo",
   },
   description:
-    "Product designer building clear, accessible mobile and web products. Case studies: Hollis, Stikko, Pill Pal and Culture Scape.",
+    "Tsolaye Eyeoyibo is a product designer and design engineer who designs and ships clear mobile and web products across fintech, health and consumer apps, tested with real users. Case studies: Hollis, Stikko, Pill Pal and Culture Scape.",
+  keywords: [
+    "Product Designer",
+    "Design Engineer",
+    "UX Designer",
+    "UI Designer",
+    "Product Design",
+    "UX/UI",
+    "Design Systems",
+    "Figma",
+    "Front-end",
+    "Mobile app design",
+    "Web design",
+    "Tsolaye Eyeoyibo",
+  ],
   openGraph: {
-    title: "Tsolaye - Product Designer",
+    title: "Tsolaye Eyeoyibo, Product Designer and Design Engineer",
     description:
-      "Product designer building clear, accessible mobile and web products. Case studies: Hollis, Stikko, Pill Pal and Culture Scape.",
+      "Designs and ships clear mobile and web products across fintech, health and consumer apps, tested with real users.",
     type: "website",
     siteName: "Tsolaye Eyeoyibo",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Tsolaye - Product Designer",
+    title: "Tsolaye Eyeoyibo, Product Designer and Design Engineer",
     description:
-      "Product designer building clear, accessible mobile and web products. Case studies: Hollis, Stikko, Pill Pal and Culture Scape.",
+      "Designs and ships clear mobile and web products across fintech, health and consumer apps, tested with real users.",
   },
+};
+
+// Structured data (schema.org Person): lets ATS, search engines and AI tools
+// read who Tsolaye is, the role, skills and verified links as plain data.
+const personJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "Person",
+  name: "Tsolaye Eyeoyibo",
+  jobTitle: "Product Designer & Design Engineer",
+  url: "https://eyeoyibotsolaye.com",
+  email: "mailto:suntsola924@gmail.com",
+  description:
+    "Product designer and design engineer who designs and ships clear mobile and web products across fintech, health and consumer apps, tested with real users before they launch.",
+  knowsAbout: [
+    "Product Design",
+    "UX Design",
+    "UI Design",
+    "Design Systems",
+    "User Research",
+    "Usability Testing",
+    "Design Engineering",
+    "Front-end Development",
+    "Figma",
+    "Mobile App Design",
+    "Web Design",
+  ],
+  sameAs: [
+    "https://www.linkedin.com/in/eyeoyibo/",
+    "https://www.behance.net/sundaysola",
+    "https://github.com/Blaqforce999",
+  ],
 };
 
 export default function RootLayout({
@@ -74,6 +119,10 @@ export default function RootLayout({
       <body
         className={`${inter.variable} ${happyGo.variable} ${genos.variable} ${dmSans.variable} ${manrope.variable} antialiased font-sans`}
       >
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}
+        />
         <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>
