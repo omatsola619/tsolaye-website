@@ -1,8 +1,8 @@
 import { HugeiconsIcon } from "@hugeicons/react";
-import { ArrowUpRight01Icon, Linkedin01Icon } from "@hugeicons/core-free-icons";
+import { Linkedin01Icon, Calendar01Icon } from "@hugeicons/core-free-icons";
 import PrimaryButton from "./PrimaryButton";
 import WhatClientsSay from "./about/WhatClientsSay";
-import { EMAIL, LINKEDIN_URL } from "@/data/contact";
+import { LINKEDIN_URL, CALENDLY_URL } from "@/data/contact";
 
 const stats: { num: string; label: string; labelMobile?: string }[] = [
   { num: "25+", label: "Projects delivered" },
@@ -39,10 +39,12 @@ export default function AboutLeftColumn() {
             </p>
           </div>
 
-          {/* ---------- Mobile: three stacked actions ---------- */}
+          {/* ---------- Mobile: stacked actions ---------- */}
           <div className="lg:hidden flex flex-col gap-[12px] w-full">
             <a
-              href={`mailto:${EMAIL}`}
+              href={CALENDLY_URL}
+              target="_blank"
+              rel="noopener noreferrer"
               className="flex gap-[6px] items-center justify-center h-[48px] px-3 rounded-full transition-opacity hover:opacity-80 rd-cta"
               style={{ backgroundColor: "var(--rd-btn-bg)" }}
             >
@@ -50,50 +52,41 @@ export default function AboutLeftColumn() {
                 className="font-[family-name:var(--font-dm-sans)] font-semibold text-[15px] whitespace-nowrap"
                 style={{ color: "var(--rd-btn-text)" }}
               >
-                Email me
+                Book a call
               </span>
               <span className="relative shrink-0 flex items-center" style={{ color: "var(--rd-btn-text)" }}>
-                <HugeiconsIcon icon={ArrowUpRight01Icon} size={18} />
+                <HugeiconsIcon icon={Calendar01Icon} size={18} />
               </span>
             </a>
-            <a
-              href={LINKEDIN_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="flex gap-[6px] items-center justify-center h-[48px] px-3 rounded-full border transition-opacity hover:opacity-70"
-              style={{ borderColor: "var(--rd-border)" }}
-            >
-              <span className="relative shrink-0 flex items-center" style={{ color: "var(--rd-text)" }}>
-                <HugeiconsIcon icon={Linkedin01Icon} size={16} />
-              </span>
-              <span
-                className="font-[family-name:var(--font-dm-sans)] font-medium text-[15px] whitespace-nowrap"
-                style={{ color: "var(--rd-text)" }}
-              >
-                LinkedIn
-              </span>
-            </a>
+            <p className="font-[family-name:var(--font-dm-sans)] text-[13px] opacity-55" style={{ color: "var(--rd-text)" }}>
+              Free 30-min intro, no pressure.
+            </p>
           </div>
 
           {/* ---------- Desktop ---------- */}
-          <div className="hidden lg:flex gap-[12px] items-center">
-            <PrimaryButton label="Email me" icon={ArrowUpRight01Icon} href={`mailto:${EMAIL}`} variant="cta" />
-            <a
-              href={LINKEDIN_URL}
-              target="_blank"
-              rel="noreferrer"
-              className="flex gap-[6px] items-center px-[8px] py-[4px] hover:opacity-70 transition-opacity"
-            >
-              <span className="relative shrink-0 flex items-center" style={{ color: "var(--rd-text)" }}>
-                <HugeiconsIcon icon={Linkedin01Icon} size={16} />
-              </span>
-              <span
-                className="font-[family-name:var(--font-dm-sans)] font-medium text-[16px] tracking-[-0.096px] whitespace-nowrap"
-                style={{ color: "var(--rd-text)" }}
+          <div className="hidden lg:flex flex-col gap-[8px] items-start">
+            <div className="flex gap-[12px] items-center">
+              <PrimaryButton label="Book a call" icon={Calendar01Icon} href={CALENDLY_URL} target="_blank" variant="cta" />
+              <a
+                href={LINKEDIN_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="flex gap-[6px] items-center px-[8px] py-[4px] hover:opacity-70 transition-opacity"
               >
-                LinkedIn
-              </span>
-            </a>
+                <span className="relative shrink-0 flex items-center" style={{ color: "var(--rd-text)" }}>
+                  <HugeiconsIcon icon={Linkedin01Icon} size={16} />
+                </span>
+                <span
+                  className="font-[family-name:var(--font-dm-sans)] font-medium text-[16px] tracking-[-0.096px] whitespace-nowrap"
+                  style={{ color: "var(--rd-text)" }}
+                >
+                  LinkedIn
+                </span>
+              </a>
+            </div>
+            <p className="font-[family-name:var(--font-dm-sans)] text-[13px] opacity-55 pl-[2px]" style={{ color: "var(--rd-text)" }}>
+              Free 30-min intro, no pressure.
+            </p>
           </div>
         </div>
 

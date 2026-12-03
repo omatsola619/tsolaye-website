@@ -30,8 +30,8 @@ export const productsBuilt: SelectedWorkItem[] = [
     context: "Designed & built solo · Web app",
     description:
       "African students struggle to find and compare scholarships. I designed and built a free platform that breaks every opportunity into a clear listing students can search, save and apply to.",
-    image: "/redesign/projects/bursa.jpg",
-    imageFit: "contain",
+    image: "/redesign/projects/bursa-cover.webp",
+    imageFit: "cover",
     tags: ["Design + build", "AI-assisted build", "Claude Code"],
     href: "https://bursa-scholar.vercel.app",
     cardBg: "#f7f7f7",
@@ -45,8 +45,8 @@ export const productsBuilt: SelectedWorkItem[] = [
     context: "Designed & built solo · Web app",
     description:
       "A free, web-first platform where people record what they own and build (possessions, savings, a business) and see their progress over time. Designed and built end to end.",
-    image: "/redesign/projects/vantea.jpg",
-    imageFit: "contain",
+    image: "/redesign/projects/vantea-cover.webp",
+    imageFit: "cover",
     tags: ["Design + build", "AI-assisted build", "Claude Code"],
     href: "https://vantea-omega.vercel.app",
     cardBg: "#f7f7f7",
@@ -60,8 +60,8 @@ export const productsBuilt: SelectedWorkItem[] = [
     context: "Designed & built · E-commerce website",
     description:
       "An e-commerce site for a cake and snack brand. I designed and built the storefront so customers can browse treats and order for everyday cravings or special moments.",
-    image: "/redesign/projects/mesxico.jpg",
-    imageFit: "contain",
+    image: "/redesign/projects/mesxico-cover.webp",
+    imageFit: "cover",
     tags: ["Design + build", "E-commerce", "Claude Code"],
     href: "https://www.mesxicofoods.com",
     cardBg: "#f7f7f7",

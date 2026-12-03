@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import TopNav from "./TopNav";
 import ProjectList from "./ProjectList";
+import FloatingWhatsApp from "./FloatingWhatsApp";
 import type { Project, ProjectSection } from "@/data/projects";
 
 export default function RedesignShell({
@@ -49,6 +50,8 @@ export default function RedesignShell({
         <ProjectList projects={projects} sections={sections} trailingSection={trailingSection} />
       </div>
       </main>
+
+      <FloatingWhatsApp />
     </div>
   );
 }

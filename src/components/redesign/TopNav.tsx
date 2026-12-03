@@ -6,6 +6,7 @@ import { HugeiconsIcon } from "@hugeicons/react";
 import { Menu01Icon, Download04Icon } from "@hugeicons/core-free-icons";
 import PrimaryButton from "./PrimaryButton";
 import ThemeToggle from "./ThemeToggle";
+import EmailNavButton from "./EmailNavButton";
 import MobileMenu from "./MobileMenu";
 
 const links = [
@@ -61,6 +62,7 @@ export default function TopNav({ activePath }: { activePath: string }) {
 
         <div className="hidden lg:flex items-center gap-[16px]">
           <ThemeToggle />
+          <EmailNavButton />
           <PrimaryButton
             label="Download CV"
             icon={Download04Icon}
@@ -71,6 +73,7 @@ export default function TopNav({ activePath }: { activePath: string }) {
 
         <div className="flex lg:hidden items-center gap-[8px]">
           <ThemeToggle />
+          <EmailNavButton />
           <button
             ref={menuButtonRef}
             onClick={() => setMenuOpen(true)}
