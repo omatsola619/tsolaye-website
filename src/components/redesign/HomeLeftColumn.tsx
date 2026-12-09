@@ -36,12 +36,20 @@ export default function HomeLeftColumn() {
             Product Designer &amp; Design Engineer
           </p>
           <p
-            className="font-[family-name:var(--font-dm-sans)] text-[15px] lg:text-[16px] leading-[1.55] lg:leading-[22px] tracking-[-1px] opacity-80 w-full lg:w-[462px]"
-            style={{ color: "var(--rd-text)" }}
+            className="font-[family-name:var(--font-dm-sans)] text-[15px] lg:text-[16px] leading-[1.55] lg:leading-[22px] tracking-[-1px] w-full lg:w-[462px]"
+            style={{ color: "color-mix(in srgb, var(--rd-text) 80%, transparent)" }}
           >
-            I help founders and product teams design and ship clear mobile and web products
-            across fintech, health, and consumer apps. I test every one with real users
-            before it launches.
+            I help founders design and ship clear mobile and web products across fintech,
+            health and consumer apps, tested with real users before launch. Most recently,
+            solo designer at ST Holdings:{" "}
+            <strong className="font-semibold" style={{ color: "var(--rd-text)" }}>
+              70,000+ traders
+            </strong>
+            , 150+ countries,{" "}
+            <strong className="font-semibold" style={{ color: "var(--rd-text)" }}>
+              {"$1.9T+ trading volume"}
+            </strong>
+            .
           </p>
 
           {/* Proof row — real results on the first screen (echoed from About). */}

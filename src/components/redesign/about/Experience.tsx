@@ -1,13 +1,13 @@
 const roles = [
   {
-    company: "ST Holding Stock Brokerage",
+    company: "ST Holdings",
     meta: "Product Designer · Jan–Aug 2026 · Remote (Bahamas)",
-    body: "Led the end-to-end redesign of a brokerage web app, from onboarding to dashboard. Streamlined sign-up cut onboarding drop-off by 28%; built and documented the design system.",
+    body: "Solo designer for a brokerage group with 70,000+ traders in 150+ countries and $1.9T+ in trading volume. Redesigned the web app from onboarding to dashboard; streamlined sign-up cut drop-off by 28%. Built and documented the design system. Under NDA, walkthrough available on a call.",
   },
   {
     company: "Mobile App Builders LLC",
     meta: "Product Designer · Jul 2025–Aug 2026 · Remote (Texas, USA)",
-    body: "Took a mobile app from an ambiguous idea to testable flows and a shipped product, now live on the App Store and Play Store.",
+    body: "Took a mobile app from an ambiguous idea to testable flows and a shipped product.",
   },
   {
     company: "Petaverse",
