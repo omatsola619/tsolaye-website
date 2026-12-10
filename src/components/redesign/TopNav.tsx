@@ -62,7 +62,7 @@ export default function TopNav({ activePath }: { activePath: string }) {
 
         <div className="hidden lg:flex items-center gap-[16px]">
           <ThemeToggle />
-          <EmailNavButton />
+          <EmailNavButton showLabel />
           <PrimaryButton
             label="Download CV"
             icon={Download04Icon}
